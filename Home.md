@@ -1,16 +1,16 @@
-1. Introduction
-a. Purpose
-b. Scope
-c. Overview
-2. Description
-a. Product Components
-b. The Client
-c. The Server
-d. The Database
-e. Users
-3. Requirements
-a. UI Requirements
-b. Functional Requirements
-c. Non-Functional Requirements
-4. Prioritization
-5. Diagrams
+#Introduction
+1. Purpose
+2. Scope
+3. Overview
+#Description
+1. Product Components
+2. The Client
+3. The Server
+4. The Database
+5. Users
+#Requirements
+1. UI Requirements
+2. Functional Requirements
+3. Non-Functional Requirements
+#Prioritization
+#Diagrams
