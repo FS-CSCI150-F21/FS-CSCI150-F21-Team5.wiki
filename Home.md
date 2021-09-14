@@ -1,7 +1,7 @@
 # Introduction
-## Purpose
-## Scope
-## Overview
+## 1. Purpose
+## 2. Scope
+## 3. Overview
 # Description
 ## Product Components
 1. The Client
