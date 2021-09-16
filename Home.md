@@ -1,4 +1,4 @@
-# 1. [Introduction](Section 1)
+# 1. [Introduction](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/wiki/Section-1)
 ## 1.1 Purpose
 ## 1.2 Scope
 ## 1.3 Overview
