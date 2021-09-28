@@ -1,3 +1,7 @@
+Current version of the SRS here:
+
+We haven't transferred it over because of the GitHub public/private problem.
+
 # 1. [Introduction](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/wiki/Section-1)
 ## 1.1 Purpose
 ## 1.2 Scope
