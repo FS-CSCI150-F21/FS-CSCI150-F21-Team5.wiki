@@ -1,4 +1,4 @@
-Current version of the SRS here:
+Current version of the SRS here: https://docs.google.com/document/d/1mmAk5t32UTLhX_8dvx6iRNlINQKe7qjKIkIjuiJq5cU/edit?usp=sharing
 
 We haven't transferred it over because of the GitHub public/private problem.
 
