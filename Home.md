@@ -89,7 +89,8 @@ dependencies:
 * Schema for the database
 
 # 5. Diagrams
-* Wireframe
+* Wire frame
+![Wire Frame](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/main/docs/Wireframe.png)
 
 * Database schema
 
