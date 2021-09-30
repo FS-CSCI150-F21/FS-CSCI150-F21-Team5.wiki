@@ -93,5 +93,6 @@ dependencies:
 ![Wire Frame](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/main/docs/Wireframe.png)
 
 * Database schema
+![Database Schema](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/main/docs/Shakshuka%20database%20ERD.png)
 
 
