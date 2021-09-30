@@ -29,13 +29,56 @@ Users will be required to create an account. A user will have the choice of usin
 
 # 3. Requirements
 ## 3.1 UI Requirements
-1. login page
-2. Button navigation bar
-3. Recipe page
-4. Groceries page
-5  Search page
+* login page
+* Buttom navigation bar
+* Recipe page
+* Groceries page
+* Search page
 
 ## 3.2 Functional Requirements
+ID: FR1
+#### On-boarding page
+
+Description: The user will be able to sign with their account be that an apple, google, or email account or register a new account.
+rationale:  necessary to separate user recipes by account id.
+dependency: N/A
+
+ID: FR2
+#### Bottom navigation
+Description: a navigation bar located at the bottom of the screen enabling users to quickly access different pages of the app.
+rational: Users need a way to quickly and easily navigate to different parts of the app.
+dependency: FR1
+
+ID: FR3
+#### Recipes page
+Description: A page specific to each user that displays all of their recipes.
+rational: Allow users to view and manage all of their recipes.
+Dependency: FR2
+
+ID: FR4
+#### Add floating action button
+description: floating action button for users to tap on and create recipes
+rational: enable users to to create their own recipes
+dependencies: FR3
+
+ID: FR5
+#### Meal plan page
+Description: Displays a list of weeks. Each week button will take the user to a screen that displays that week's meal prep plan.
+rational:
+dependencies:
+
+ID: FR6
+#### Grocery List page
+Description: Displays what ingredients the user must buy.
+rational:
+dependencies:
+
+ID: FR7
+#### Search Page
+Description: Has a search bar that accepts users' search queries. Displays a grid of recipe tags that will filter results.
+rational:
+dependencies:
+
 ## 3.3 Non-Functional Requirements
 # 4. Prioritization
 # 5. Diagrams
