@@ -89,3 +89,8 @@ dependencies:
 * Schema for the database
 
 # 5. Diagrams
+* Wireframe
+
+* Database schema
+
+
