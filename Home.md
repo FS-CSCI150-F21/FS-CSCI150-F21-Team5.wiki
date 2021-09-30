@@ -29,10 +29,13 @@ Users will be required to create an account. A user will have the choice of usin
 
 # 3. Requirements
 ## 3.1 UI Requirements
-* login page
-* Buttom navigation bar
+* Login page
+* On-Boarding page
+* Bottom navigation bar
 * Recipe page
 * Groceries page
+* Meal plan page
+* Floating action button
 * Search page
 
 ## 3.2 Functional Requirements
