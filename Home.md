@@ -80,5 +80,12 @@ rational:
 dependencies:
 
 ## 3.3 Non-Functional Requirements
+* Security: Protect user information
+* Compatibility: The App will function on all browsers and mobile devices
+* Usability: The App will load within 1 second
+
 # 4. Prioritization
+* Prototype for UI 
+* Schema for the database
+
 # 5. Diagrams
