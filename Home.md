@@ -1,7 +1,5 @@
 Current version of the SRS here: https://docs.google.com/document/d/1mmAk5t32UTLhX_8dvx6iRNlINQKe7qjKIkIjuiJq5cU/edit?usp=sharing
 
-We haven't transferred it over because of the GitHub public/private problem.
-
 # 1. [Introduction](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/wiki/Section-1)
 ## 1.1 Purpose
 Shakshuka is a recipe planning and meal preparation app that helps users manage their recipes, plan meals, and eat better. Users using their App or the browser interface to upload, download and search for recipes with the data safely stored in the cloud server.
