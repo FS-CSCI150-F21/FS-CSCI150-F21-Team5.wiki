@@ -96,6 +96,7 @@ dependencies:
 * Security: Protect user information
 * Compatibility: The App will function on all browsers and mobile devices
 * Usability: The App will load within 1 second
+* Recipe Recommendations: Recipes Page will recommend recipes
 
 # 4. Prioritization
 * Prototype for UI 
