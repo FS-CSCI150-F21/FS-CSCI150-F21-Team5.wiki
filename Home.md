@@ -45,6 +45,18 @@ rationale:  necessary to separate user recipes by account id.
 dependency: N/A
 
 ID: FR2
+#### Add Recipe
+Description: a function that takes in user input from the application and inserting that data into the firestore database.
+rational: users need a way to store their recipes in the cloud as a backup.
+dependency: FR1
+
+ID: FR3
+#### retrieve recipes
+Description: A method to retrieve recipes from the firestore database
+rational: Users need a way to retrieve their recipes from the cloud in order recover recipes when signing in on a new device.
+dependency: FR1, FR2
+
+ID: FR2
 #### Bottom navigation
 Description: a navigation bar located at the bottom of the screen enabling users to quickly access different pages of the app.
 rational: Users need a way to quickly and easily navigate to different parts of the app.
