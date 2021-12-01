@@ -1,4 +1,4 @@
-Current version of the SRS here: https://docs.google.com/document/d/1mmAk5t32UTLhX_8dvx6iRNlINQKe7qjKIkIjuiJq5cU/edit?usp=sharing
+Old version of the SRS here: https://docs.google.com/document/d/1mmAk5t32UTLhX_8dvx6iRNlINQKe7qjKIkIjuiJq5cU/edit?usp=sharing
 
 # 1. [Introduction](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/wiki/Section-1)
 ## 1.1 Purpose
@@ -37,24 +37,12 @@ Users will be required to create an account. A user will have the choice of usin
 * Search page
 
 ## 3.2 Functional Requirements
+
 ID: FR1
 #### On-boarding page
-
 Description: The user will be able to sign with their account be that an apple, google, or email account or register a new account.
 rationale:  necessary to separate user recipes by account id.
 dependency: N/A
-
-ID: FR2
-#### Add Recipe
-Description: a function that takes in user input from the application and inserting that data into the firestore database.
-rational: users need a way to store their recipes in the cloud as a backup.
-dependency: FR1
-
-ID: FR3
-#### retrieve recipes
-Description: A method to retrieve recipes from the firestore database
-rational: Users need a way to retrieve their recipes from the cloud in order recover recipes when signing in on a new device.
-dependency: FR1, FR2
 
 ID: FR2
 #### Bottom navigation
@@ -64,9 +52,9 @@ dependency: FR1
 
 ID: FR3
 #### Recipes page
-Description: A page specific to each user that displays all of their recipes.
-rational: Allow users to view and manage all of their recipes.
-Dependency: FR2
+Description: A page specific to each user that displays all of their recipes. Includes a method to retrieve recipes from the firestore database and a function that takes in user input from the application and inserting that data into the firestore database.
+rational: Allow users to view and manage all of their recipes. Users need a way to retrieve their recipes from the cloud in order recover recipes when signing in on a new device and a way to store their recipes in the cloud as a backup.
+dependency: FR1, FR2
 
 ID: FR4
 #### Add floating action button
