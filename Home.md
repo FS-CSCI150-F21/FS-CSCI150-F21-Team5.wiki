@@ -95,6 +95,16 @@ dependencies:
 ![Wire Frame](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/main/docs/Wireframe.png)
 
 * Database schema
-![Database Schema](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/main/docs/Shakshuka%20database%20ERD.png)
+![ERD Database](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/0ffca91dd2cf127a2e45100074ab1322fe794da3/docs/Shakshuka%20database%20ERD.png)
 
+* Class Diagram
+![Class Diagram](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/0ffca91dd2cf127a2e45100074ab1322fe794da3/docs/Class%20Diagram.png)
 
+* Prototype
+![prototype](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/0ffca91dd2cf127a2e45100074ab1322fe794da3/docs/prototype.png)
+
+* Sequence Diagram
+![Sequence Diagram](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/0ffca91dd2cf127a2e45100074ab1322fe794da3/docs/sequence%20diagram.png)
+
+* Use Case Diagram
+![use case diagram](https://github.com/FS-CSCI150-F21/FS-CSCI150-F21-Team5/blob/0ffca91dd2cf127a2e45100074ab1322fe794da3/docs/use%20case%20diagram.png)
